@@ -1,0 +1,6 @@
+# Credenciais
+segredos.h
+
+# Arquivos gerados
+build/
+.DS_Store
